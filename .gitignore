@@ -1,0 +1,68 @@
+# --- Secrets & environment ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+
+# --- Editors / IDEs ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Logs & temp ---
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.next/
+.turbo/
+
+# --- Build output ---
+dist/
+build/
+out/
+coverage/
+
+# --- Scraping ---
+.cache/
+*.sqlite-journal
+
+# --- Claude Code (local, per-user) ---
+.claude/settings.local.json
+
+# --- Local scratch issues (setup-matt-pocock-skills) ---
+# .scratch/
